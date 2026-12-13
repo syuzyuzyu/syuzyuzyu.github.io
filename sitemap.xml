@@ -22,6 +22,20 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <!-- 小規模事業者持続化補助金の申請と交付決定後の実務（発注・支払・証拠書類）
+  <url>
+    <loc>https://gyouseidesign.com/business/jizokuka/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url> -->
+  <!-- 個人のお客様：終活 -->
+  <url>
+    <loc>https://gyouseidesign.com/life/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
   <!-- 相続でやることチェックリスト（/guide/）はnoindexのためsitemapには含めない -->
   <!-- プライバシーポリシー・免責事項 -->
   <url>

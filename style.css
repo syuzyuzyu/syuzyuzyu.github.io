@@ -1484,7 +1484,7 @@ body.modal-open {
     display: flex;
     flex-direction: column;
     gap: 1.25rem;
-    margin-top: 3rem;
+    margin-top: 0.5rem;
 }
 
 .process-step {
@@ -2411,6 +2411,264 @@ body.modal-open {
     line-height: 1.7;
 }
 
+/* toB Subsidy Experience - 小規模事業者持続化補助金「自身でできるか判断する」（/business/jizokuka/、常に静的、docs/Phase1/06参照） */
+.subsidy-experience {
+    padding: 5rem 2rem;
+    background: var(--base-color);
+}
+
+.subsidy-experience__lead {
+    max-width: 720px;
+    margin: 0 auto 2rem;
+    text-align: center;
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+.subsidy-experience__reasons {
+    /* max-width: 720px; */
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.subsidy-experience__reason {
+    padding: 1.5rem 1.75rem;
+    background: #fff;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+}
+
+.subsidy-experience__reason-title {
+    font-size: 1.4rem;
+    color: var(--main-color-dark);
+    font-weight: bold;
+    margin-bottom: 1rem;
+    line-height: 1.6;
+}
+
+.subsidy-experience__reason-text {
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+.subsidy-experience__reason-text + .subsidy-experience__reason-text {
+    margin-top: 0.75rem;
+}
+
+.subsidy-experience .process-step {
+    align-items: flex-start;
+}
+
+.subsidy-experience__substeps {
+    margin: 0.5rem 0 0;
+    padding-left: 1.25rem;
+    line-height: 1.75;
+}
+
+.subsidy-experience__substeps li {
+    margin-bottom: 0.5rem;
+}
+
+.subsidy-experience__substeps li:last-child {
+    margin-bottom: 0;
+}
+
+.subsidy-experience__table-wrap {
+    margin: 0.75rem 0;
+    overflow-x: auto;
+}
+
+.subsidy-experience__table {
+    width: 100%;
+    min-width: 560px;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: var(--text-color);
+}
+
+.subsidy-experience__table th,
+.subsidy-experience__table td {
+    padding: 0.6rem 0.75rem;
+    border: 1px solid #e9ecef;
+    text-align: left;
+    vertical-align: top;
+}
+
+.subsidy-experience__table thead th {
+    background: rgba(var(--main-color-rgb), 0.08);
+    color: var(--main-color-dark);
+    font-weight: bold;
+}
+
+.subsidy-experience__table tbody th {
+    background: var(--base-color);
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.subsidy-experience__principles {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+.subsidy-experience__principles li {
+    margin-bottom: 0.5rem;
+}
+
+.subsidy-experience__principles li:last-child {
+    margin-bottom: 0;
+}
+
+.subsidy-experience__conclusion {
+    max-width: 720px;
+    margin: 2rem auto 0;
+    padding: 1.5rem 1.75rem;
+    background: rgba(var(--main-color-rgb), 0.08);
+    border-left: 4px solid var(--main-color-dark);
+    border-radius: 8px;
+}
+
+.subsidy-experience__conclusion-title {
+    font-weight: bold;
+    color: var(--main-color-dark);
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.subsidy-experience__conclusion-text {
+    color: var(--text-color);
+    line-height: 1.8;
+    margin-bottom: 0.75rem;
+}
+
+.subsidy-experience__conclusion-text:last-child {
+    margin-bottom: 0;
+}
+
+.subsidy-experience__closing {
+    max-width: 720px;
+    margin: 2rem auto 1.5rem;
+    text-align: center;
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+.subsidy-experience__cta {
+    display: block;
+    margin: 0 auto;
+    width: fit-content;
+}
+
+/* 2026年11月：交付決定後の実務ノウハウ統合に伴う最小限の追加
+   （H2段階見出し・H4小見出し・前提と注意ボックス・フォルダ構成のコードブロック・小さい表） */
+.subsidy-experience__notice {
+    max-width: 720px;
+    margin: 0 auto 2.5rem;
+    padding: 1.25rem 1.5rem;
+    background: rgba(var(--accent-color-rgb), 0.06);
+    border: 2px solid var(--accent-color);
+    border-radius: 8px;
+    color: var(--text-color);
+}
+
+.subsidy-experience__notice-title {
+    font-weight: bold;
+    color: var(--accent-color);
+    margin-bottom: 0.25rem;
+}
+
+.subsidy-experience__phase-title {
+    margin: 3rem 0 1rem;
+    padding-bottom: 0.5rem;
+    font-size: 1.6rem;
+    line-height: 1.5;
+    color: var(--main-color-dark);
+    border-bottom: 3px solid var(--main-color);
+}
+
+.subsidy-experience__phase-lead {
+    margin-bottom: 1rem;
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+.subsidy-experience__sub-title {
+    margin: 1.5rem 0 0.5rem;
+    font-size: 1.1rem;
+    color: var(--main-color-dark);
+    line-height: 1.6;
+}
+
+.subsidy-experience__reason-title + .subsidy-experience__sub-title {
+    margin-top: 0;
+}
+
+.subsidy-experience__substeps + .subsidy-experience__reason-text,
+.subsidy-experience__table-wrap + .subsidy-experience__substeps {
+    margin-top: 0.75rem;
+}
+
+.subsidy-experience code {
+    font-family: Menlo, Consolas, monospace;
+    font-size: 0.85em;
+    overflow-wrap: anywhere;
+}
+
+.subsidy-experience__code {
+    margin: 1rem 0 0;
+    padding: 1rem 1.25rem;
+    background: var(--base-color);
+    border: 1px solid #e9ecef;
+    border-radius: 6px;
+    overflow-x: auto;
+    line-height: 1.7;
+    font-size: 0.85rem;
+}
+
+.subsidy-experience__code code {
+    overflow-wrap: normal;
+    font-size: inherit;
+}
+
+.subsidy-experience__table--compact {
+    min-width: 0;
+}
+
+.subsidy-experience__table--compact tbody th {
+    white-space: normal;
+}
+
+/* 経費×書類の一覧表：行見出しを折り返し、〇／ーのセルは中央寄せ */
+.subsidy-experience__table--matrix tbody th {
+    white-space: normal;
+    width: 8em;
+}
+
+.subsidy-experience__table--matrix td {
+    text-align: center;
+}
+
+@media (max-width: 640px) {
+    .subsidy-experience {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .subsidy-experience__reason {
+        padding: 1.25rem 1rem;
+    }
+
+    .subsidy-experience__phase-title {
+        font-size: 1.3rem;
+    }
+}
+
 /* toB POINT - Alternating image/text */
 .tob-points {
     padding: 5rem 2rem;
@@ -2712,7 +2970,8 @@ body.modal-open {
 /* このページにはフルスクリーンのヒーロー画像がなく、他ページ共通の
    「scrollY>80でヘッダーがフェードイン」という挙動だと読み込み直後は
    ロゴ・ナビが一切見えなくなるため、常時表示に固定する */
-body.soudan-page .header {
+body.soudan-page .header,
+body.jizokuka-page .header {
     transform: translateY(0) !important;
     opacity: 1 !important;
     pointer-events: auto !important;
@@ -3215,4 +3474,286 @@ body.privacy-page .header {
 
 .legal-disclaimer .guide-section__card {
     border-left: 4px solid var(--accent-color);
+}
+
+/* ===== /life/ 終活の料金シミュレーター ===== */
+.life-sim__phase {
+    margin-left: 0.6rem;
+    font-weight: normal;
+    font-size: 0.8rem;
+    color: var(--main-color-dark);
+}
+
+.life-sim__item .life-sim__price {
+    display: block;
+    font-size: 0.78rem;
+    font-weight: normal;
+    opacity: 0.85;
+}
+
+.life-sim__item {
+    text-align: center;
+    line-height: 1.4;
+    border-radius: 14px;
+}
+
+.life-sim__note {
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+    color: var(--text-color);
+    opacity: 0.8;
+}
+
+.life-sim__heading2 {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px dashed #dee2e6;
+}
+
+.life-sim__result-title {
+    font-weight: bold;
+    color: var(--main-color-dark);
+    margin: 1rem 0 0.4rem;
+}
+
+.life-sim__result-title:first-child {
+    margin-top: 0;
+}
+
+.life-sim__lines {
+    margin: 0 0 0.5rem 1.2rem;
+    font-size: 0.88rem;
+}
+
+.life-sim__set {
+    font-size: 1rem;
+}
+
+.life-sim__amount {
+    font-size: 1.4rem;
+    color: var(--main-color-dark);
+}
+
+.life-sim__save {
+    display: inline-block;
+    margin-left: 0.6rem;
+    padding: 0.1rem 0.6rem;
+    border-radius: 999px;
+    background: var(--main-color-dark);
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.life-sim__sub {
+    font-size: 0.82rem;
+    opacity: 0.85;
+    margin-top: 0.3rem;
+}
+
+.life-sim__cta {
+    display: block;
+    margin-top: 1rem;
+    text-align: center;
+}
+
+.life-plans-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+@media (max-width: 1024px) {
+    .life-plans-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .life-plans-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.life-sim__group {
+    margin: 1.75rem 0 0.75rem;
+    padding-bottom: 0.3rem;
+    border-bottom: 1px dashed #dee2e6;
+    font-weight: bold;
+    color: var(--main-color-dark);
+}
+
+.life-sim__group:first-of-type {
+    margin-top: 0;
+}
+
+.plan-diagnostic__q.is-unanswered .plan-diagnostic__q-label {
+    color: #b3412f;
+}
+
+.life-sim__error {
+    min-height: 1em;
+    color: #b3412f;
+    font-size: 0.85rem;
+    text-align: center;
+    margin: 0.5rem 0;
+}
+
+.life-sim__pricelink {
+    text-align: center;
+    margin-top: -0.5rem;
+}
+
+.life-sim__link {
+    background: none;
+    border: none;
+    padding: 0;
+    color: var(--main-color-dark);
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.life-sim__intro {
+    margin-top: 1.5rem;
+    text-align: center;
+}
+
+.life-sim__intro .life-sim__result-title {
+    font-size: 1.15rem;
+}
+
+.life-sim__reco {
+    display: inline-block;
+    margin-top: 0.75rem;
+    padding: 0.15rem 0.8rem;
+    border-radius: 4px;
+    background: #b3412f;
+    color: #fff;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.life-sim__reco + .life-sim__set {
+    margin-top: 0.3rem;
+}
+
+.life-sim__reserve-link {
+    margin-top: 1rem;
+}
+
+.life-sim__reserve-link .life-sim__link {
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.life-sim__reco-card {
+    max-width: 360px;
+    margin: 1rem auto 0;
+    text-align: left;
+}
+
+.life-sim__reco-card:empty {
+    display: none;
+}
+
+.life-sim__reco-card {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    max-width: none;
+}
+
+.life-sim__reco-card .plan-card {
+    flex: 1 1 280px;
+    max-width: 340px;
+}
+
+.service-life-link {
+    margin-top: 2rem;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+.service-life-link a {
+    color: var(--main-color-dark);
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+/* 料金一覧ボタン（トップ：相続手続きの料金一覧） */
+.price-list-link {
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+.price-list-link__btn {
+    background: none;
+    border: none;
+    padding: 0;
+    color: var(--main-color-dark);
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+/* /life/ 安否確認アプリ（kawarine）の紹介：PCは左に説明・右に画像 */
+.life-app {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    max-width: 860px;
+    margin: 3rem auto 0;
+    padding: 2rem 2.5rem;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.life-app__text {
+    flex: 1 1 auto;
+}
+
+.life-app__label {
+    font-size: 0.85rem;
+    color: var(--main-color-dark);
+    font-weight: bold;
+    margin-bottom: 0.3rem;
+}
+
+.life-app__title {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+
+.life-app__text > p:not(.life-app__label) {
+    line-height: 1.8;
+    margin-bottom: 1rem;
+}
+
+.life-app__image {
+    flex: 0 0 200px;
+    text-align: center;
+}
+
+.life-app__image img {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+    .life-app {
+        flex-direction: column;
+        gap: 1.5rem;
+        padding: 1.5rem 1.25rem;
+    }
+
+    .life-app__image {
+        flex-basis: auto;
+    }
+
+    .life-app__image img {
+        max-width: 180px;
+    }
 }

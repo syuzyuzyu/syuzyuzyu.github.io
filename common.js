@@ -251,7 +251,10 @@ const planContent = {
 
 document.querySelectorAll('.plan-card').forEach(card => {
     const planKey = card.dataset.plan;
-    const content = planContent[planKey];
+    // data-plan-source を持つカード（/life/ 等）は、タイトルと文言ソースをHTML側の属性から読む
+    const content = card.dataset.planSource
+        ? { title: card.dataset.planTitle, sourceId: card.dataset.planSource }
+        : planContent[planKey];
     if (!content) return;
 
     const open = () => {
@@ -293,6 +296,14 @@ document.querySelectorAll('[data-glossary]').forEach(btn => {
     });
 });
 
+// 料金一覧ボタン：data-price-list で指定した静的HTML（is-hidden）の中身をモーダルに表示
+document.querySelectorAll('[data-price-list]').forEach(btn => {
+    btn.addEventListener('click', () => {
+        const html = document.getElementById(btn.dataset.priceList)?.innerHTML || '';
+        openModalHTML(btn.dataset.priceListTitle || '料金一覧', html);
+    });
+});
+
 serviceModalClose?.addEventListener('click', closeServiceModal);
 serviceModal?.addEventListener('click', (event) => {
     if (event.target === serviceModal) {
@@ -310,6 +321,9 @@ function OnLinkClick() {
     const encodedAddress = [
         "&#x6d;", "&#x61;", "&#x69;", "&#x6c;", "&#x74;", "&#x6f;", "&#x3a;", "&#x73;", "&#x75;", "&#x7a;", "&#x75;", "&#x6b;", "&#x69;", "&#x2d;", "&#x6b;", "&#x65;", "&#x6e;", "&#x6a;", "&#x69;", "&#x40;", "&#x67;", "&#x79;", "&#x6f;", "&#x75;", "&#x73;", "&#x65;", "&#x69;", "&#x64;", "&#x65;", "&#x73;", "&#x69;", "&#x67;", "&#x6e;", "&#x2e;", "&#x63;", "&#x6f;", "&#x6d;"
     ];
+    // 件名の先頭語：/life/ は「終活」、それ以外の個人向けページは「相続」
+    const encodedPrefixLife = ["&#x7d42;", "&#x6d3b;"];
+    const encodedPrefixTop = ["&#x76f8;", "&#x7d9a;"];
     const encodedSubjectTop = [
         "&#x76f8;", "&#x8ac7;", "&#x4f9d;", "&#x983c;", "&#xff08;", "&#x500b;", "&#x4eba;", "&#x306e;", "&#x304a;", "&#x5ba2;", "&#x69d8;", "&#xff09;"
     ];
@@ -327,7 +341,10 @@ function OnLinkClick() {
 
     const address = decode(encodedAddress);
     const isBusiness = location.pathname.startsWith('/business/');
-    const subject = decode(isBusiness ? encodedSubjectBusiness : encodedSubjectTop);
+    const isLife = location.pathname.startsWith('/life/');
+    const subject = isBusiness
+        ? decode(encodedSubjectBusiness)
+        : decode(isLife ? encodedPrefixLife : encodedPrefixTop) + decode(encodedSubjectTop);
     const body = decode(encodedBody);
 
     location.href = `${address}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
